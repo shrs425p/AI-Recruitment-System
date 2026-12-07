@@ -6,7 +6,7 @@ python-docx>=1.2.0
 numpy>=1.26
 
 # AI / LLM
-ollama>=0.6.3
+ollama>=0.6.5
 anthropic>=1.15.0
 
 # GUI / Web
